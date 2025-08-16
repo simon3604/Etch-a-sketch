@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Etch a sketch</title>
+  <link rel="stylesheet" href="etch-a-sketch.css">
+  <script src="etch-a-sketch.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <div class="header">
+      <h1 class="title">Etch a sketch</h1>
+      <button id="newBtn">New</button>
+    </div>
+    <div class="container">
+      <div class="grid"></div>
+    </div>
+  </div>
+  <div class=formPopup id="form">
+    <form class="form-container">
+      <h1>New grid</h1>
+      <label for="grid-size"><b>Grid size</b></label>
+      <input type="number" placeholder="Enter Grid size" id="input" name="grid-size" required>
+
+      <button type="submit" id="submit">Enter</button>
+      <button type="button" id="cancel">Cancel</button>
+    </form>
+  </div>
+</body>
+</html>
